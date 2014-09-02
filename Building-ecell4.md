@@ -16,6 +16,21 @@ python setup.py build_ext
 python setup.py bdist_wheel
 ```
 
+### Mac OS X
+
+```shell
+brew install gsl boost hub
+brew install homebrew/science/hdf5 --enable-cxx
+
+wget https://bootstrap.pypa.io/get-pip.py
+python get-pip.py --user
+pip install cython --user
+pip install setuptools --user
+hub clone ecell/ecell4
+cd ecell4/python
+python setup.py build_ext
+```
+
 # Building C++ module
 ## Requirements
 * G++
