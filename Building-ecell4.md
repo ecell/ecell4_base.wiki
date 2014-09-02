@@ -27,6 +27,8 @@ python get-pip.py --user
 pip install cython --user
 pip install setuptools --user
 hub clone ecell/ecell4
+cp ecell4/ecell4/core/config.h.win32 ecell4/ecell4/core/config.h
+sed -i -e "s/#define WIN32_MSC 1//g" ecell4/ecell4/core/config.h
 cd ecell4/python
 python setup.py build_ext
 ```
