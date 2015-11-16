@@ -95,6 +95,7 @@ C:\path\to\myenv> Scripts\activate.bat
 
     ````
 (myenv) C:\path\to\ecell4-0.0.0-cp27-none-win32-whl> set PATH=%PATH%;C:\path\to\HDF5_Group\HDF\1.8.13\bin
+```
 
 5. 以下で実行できるか試す. うまくいけばtest.h5が作成されるはず:
 
