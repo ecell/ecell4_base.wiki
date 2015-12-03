@@ -1,6 +1,8 @@
 ## Optimization
 ### Parameters
 ### Equations
+## Import and export
+SBML, BioNetGen, Kappa
 ## Database connection
 ### Fetching annotations
 
@@ -13,7 +15,7 @@
 'rpsA, 30S ribosomal subunit protein S1.'
 ```
 
-### Fetching models
 ### Fetching entries and generating components
+### Fetching models
 ## Analysis and visualization
 ### Visualizing components
