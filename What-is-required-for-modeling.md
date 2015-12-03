@@ -19,3 +19,14 @@ SBML, BioNetGen, Kappa
 ### Fetching models
 ## Analysis and visualization
 ### Visualizing components
+
+```python
+>>> from ecell4.core import Species
+>>> sp = Species("EGFR(Y1068=P^1).Grb2(SH2^1)")
+>>> rr = create_unbinding_reaction_rule(
+... Species("EGFR(Y1068=P^1).Grb2(SH2^1)"),
+... Species("EGFR(Y1068=P)"), Species("Grb2(SH2)"), 1.0)
+>>> from ecell4.util import viz
+>>> viz.diagram(sp)
+>>> viz.diagram(rr)
+```
