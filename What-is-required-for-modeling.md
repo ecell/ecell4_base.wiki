@@ -9,7 +9,8 @@
 >>> with reaction_rules():
 ...     g6p > f6p | 1.0 | {"ecnumber": " 5.3.1.9"}
 ```
-### Accessing and modifying ReactionRules in a model
+### Filtering ReactionRules in a model
+### Modifying ReactionRules in a model
 ## Optimization
 ### Parameter sweep
 ### Parameter optimization
