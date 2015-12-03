@@ -1,8 +1,11 @@
 ## Optimization
-### Parameters
-### Equations
+### Parameter sweep
+### Parameter optimization
+### Equation determination
 ## Import and export
+### Format
 SBML, BioNetGen, Kappa
+### Pushing models to a repository
 ## Database connection
 ### Fetching annotations
 
