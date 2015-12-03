@@ -14,7 +14,7 @@
 >>> m.reaction_rules({"ecnumber": "5.3.1.9"})
 ```
 ### Modifying ReactionRules in a model
-### Definition
+### Definition in ode
 ## Optimization
 ### Parameter sweep
 ### Parameter optimization
