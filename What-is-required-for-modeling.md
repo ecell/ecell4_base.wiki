@@ -3,13 +3,16 @@
 ```python
 >>> rr = create_unimolecular_reaction_rule(
 ... Species("g6p"), Species("f6p"), 1.0)
->>> rr.set_attribute("ecnumber", " 5.3.1.9")
+>>> rr.set_attribute("ecnumber", "5.3.1.9")
 ```
 ```python
 >>> with reaction_rules():
-...     g6p > f6p | 1.0 | {"ecnumber": " 5.3.1.9"}
+...     g6p > f6p | 1.0 | {"ecnumber": "5.3.1.9"}
 ```
 ### Filtering ReactionRules in a model
+```python
+>>> m.reaction_rules({"ecnumber": "5.3.1.9"})
+```
 ### Modifying ReactionRules in a model
 ## Optimization
 ### Parameter sweep
