@@ -6,6 +6,11 @@
 ... Species("g6p"), Species("f6p"), 1.0)
 >>> rr.set_attribute("ecnumber", " 5.3.1.9")
 ```
+```python
+>>> from ecell4 import *
+>>> with reaction_rules():
+...     g6p > f6p | 1.0 | {"ecnumber": " 5.3.1.9"}
+```
 ### Accessing and modifying ReactionRules in a model
 ## Optimization
 ### Parameter sweep
