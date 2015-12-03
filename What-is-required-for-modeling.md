@@ -1,13 +1,11 @@
 ## Extending ReactionRule
 ### Attributing ReactionRules
 ```python
->>> from ecell4 import *
 >>> rr = create_unimolecular_reaction_rule(
 ... Species("g6p"), Species("f6p"), 1.0)
 >>> rr.set_attribute("ecnumber", " 5.3.1.9")
 ```
 ```python
->>> from ecell4 import *
 >>> with reaction_rules():
 ...     g6p > f6p | 1.0 | {"ecnumber": " 5.3.1.9"}
 ```
@@ -24,7 +22,6 @@ SBML, BioNetGen, Kappa
 ### Fetching annotations
 
 ```python
->>> from ecell4 import *
 >>> sp = Species("RpsA")
 >>> sp.set_attribute("bnumber", "b0911")
 >>> db.description(sp, dbtype="kegg")
@@ -38,7 +35,6 @@ SBML, BioNetGen, Kappa
 ### Visualizing components
 
 ```python
->>> from ecell4 import *
 >>> sp = Species("EGFR(Y1068=P^1).Grb2(SH2^1)")
 >>> rr = create_unbinding_reaction_rule(
 ... Species("EGFR(Y1068=P^1).Grb2(SH2^1)"),
