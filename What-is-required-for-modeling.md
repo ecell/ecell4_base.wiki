@@ -14,6 +14,7 @@
 >>> m.reaction_rules({"ecnumber": "5.3.1.9"})
 ```
 ### Modifying ReactionRules in a model
+### Definition
 ## Optimization
 ### Parameter sweep
 ### Parameter optimization
@@ -36,6 +37,7 @@ SBML, BioNetGen, Kappa
 ### Fetching entries and generating components
 ### Fetching models
 ## Analysis and visualization
+### Evaluating flux
 ### Visualizing components
 
 ```python
