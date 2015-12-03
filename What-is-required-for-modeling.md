@@ -1,5 +1,5 @@
 ## Extending ReactionRule
-### Attributing ReactionRules
+### Annotating ReactionRules
 ```python
 >>> rr = create_unimolecular_reaction_rule(
 ... Species("g6p"), Species("f6p"), 1.0)
