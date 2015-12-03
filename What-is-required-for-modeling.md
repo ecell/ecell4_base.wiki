@@ -30,3 +30,5 @@ SBML, BioNetGen, Kappa
 >>> viz.diagram(sp)
 >>> viz.diagram(rr)
 ```
+
+### Visualizing a model
