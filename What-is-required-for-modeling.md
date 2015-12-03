@@ -38,8 +38,10 @@ SBML, BioNetGen, Kappa
 ### Fetching models
 ## Analysis and visualization
 ### Evaluating flux
+```python
+>>> w.evaluate(rr)
+```
 ### Visualizing components
-
 ```python
 >>> sp = Species("EGFR(Y1068=P^1).Grb2(SH2^1)")
 >>> rr = create_unbinding_reaction_rule(
@@ -48,5 +50,4 @@ SBML, BioNetGen, Kappa
 >>> viz.diagram(sp)
 >>> viz.diagram(rr)
 ```
-
 ### Visualizing a model
