@@ -1,12 +1,11 @@
-# Windows 7 (64bit)上でE-Cell4のPython拡張をビルドする
+# How to build E-Cell4 Python wheel on Windows
 
+(Japanese)
 http://qiita.com/kaizu/items/4f193d8be4bf3cf39f5b
 
-## 準備
+## dependent libraries
 
-E-Cell4はwin32ブランチをチェックアウトして用いる. 必要なら各自Gitをインストールして使う: https://github.com/ecell/ecell4
-
-以下がビルドに利用したもの:
+### in case of Python2.7
 
 - Microsoft Visual C++ Compiler for Python 2.7: http://www.microsoft.com/en-us/download/details.aspx?id=44266
 - Python 2.7.10 (64bitではダメぽ): https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi
@@ -16,7 +15,7 @@ E-Cell4はwin32ブランチをチェックアウトして用いる. 必要なら
 - HDF5-1.8.15 Pre-built Binary (32-bit): http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.15-patch1-win32-vs2012-shared.zip
 - \<stdint.h\> for Visual Studio: http://www.vector.co.jp/soft/win95/prog/se432866.html
 
-### Python3を用いる場合
+### in case of Python3.4
 
  - Visual C++ 2010 Express: http://go.microsoft.com/fwlink/?LinkId=190491&clcid=0x411
  - Python 3.4.3(x86): https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi
