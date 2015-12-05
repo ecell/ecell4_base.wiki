@@ -22,6 +22,14 @@ http://qiita.com/kaizu/items/4f193d8be4bf3cf39f5b
  - Boost 1.58.0 Source Code: http://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.zip/download
  - HDF5-1.8.16 Pre-built Binary (32-bit): http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.16-win32-vs2012-shared.zip
 
+### in case of Python3.5
+
+- Visual C++ 2015 community
+- Python 3.5.0(we have NOT supported 64bit yet): https://www.python.org/ftp/python/3.5.0/python-3.5.0.msi
+- GSL(for msvc2015) : https://customwingsl2015.codeplex.com/downloads/get/1478649
+- Boost
+- HDF5
+
 ## building E-Cell4
 
 1. install Python and Visual C++
