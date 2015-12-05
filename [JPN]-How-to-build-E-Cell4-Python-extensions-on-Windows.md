@@ -8,29 +8,25 @@ http://qiita.com/kaizu/items/4f193d8be4bf3cf39f5b
 ### in case of Python2.7
 
 - Microsoft Visual C++ Compiler for Python 2.7: http://www.microsoft.com/en-us/download/details.aspx?id=44266
-- Python 2.7.10 (64bitではダメぽ): https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi
-- virtualenv 1.11.6のtar.gzファイル: https://pypi.python.org/packages/source/v/virtualenv/virtualenv-1.11.6.tar.gz#md5=f61cdd983d2c4e6aeabb70b1060d6f49
+- Python 2.7.10 (we have NOT supported 64bit yet): https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi
 - GSL 1.13 for Windows: http://r2d3.geldreich.net/downloads/gsl-1.13-windows-binaries.zip
 - Boost 1.59.0 Source Code: http://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.zip/download
-- HDF5-1.8.15 Pre-built Binary (32-bit): http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.15-patch1-win32-vs2012-shared.zip
+- HDF5-1.8.16 Pre-built Binary (32-bit): http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.16-win32-vs2012-shared.zip
 - \<stdint.h\> for Visual Studio: http://www.vector.co.jp/soft/win95/prog/se432866.html
 
 ### in case of Python3.4
 
  - Visual C++ 2010 Express: http://go.microsoft.com/fwlink/?LinkId=190491&clcid=0x411
- - Python 3.4.3(x86): https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi
- - GSL(msvc2010用) : http://www.icub.org/download/packages/windows/msvc10/gsl-1.14-bin-msvc10.zip
- - Boost 1.58.0 Source Code: http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.zip/download
+ - Python 3.4.3(we have NOT supported 64bit yet): https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi
+ - GSL(for msvc2010) : http://www.icub.org/download/packages/windows/msvc10/gsl-1.14-bin-msvc10.zip
+ - Boost 1.58.0 Source Code: http://sourceforge.net/projects/boost/files/boost/1.59.0/boost_1_59_0.zip/download
  - HDF5-1.8.16 Pre-built Binary (32-bit): http://www.hdfgroup.org/ftp/HDF5/current/bin/windows/extra/hdf5-1.8.16-win32-vs2012-shared.zip
 
-## ビルドの方法
+## building E-Cell4
 
-1. PythonとVisual C++を普通にインストール.
-
-2. GSL, stdint, Boostは適当な場所に解凍しておく.
-
-3. hdf5-1.8.14-win32-vs2012-shared.zipは展開して, HDF5-1.8.14-win32.exeを実行してインストール. インストールする場所やパスを通すか否かは任意.
-
+1. install Python and Visual C++
+2. unzip GSL, stdint, Boost to the appropriate path.
+3. unzip hdf5-1.8.16-win32-vs2012-shared.zip and install HDF5-1.8.14-win32.exe.
 4. C:\\path\\to\\ecell4\\ecell4\\core\\config.h.win32をC:\\path\\to\\ecell4\\ecell4\\core\\config.hという名前で保存する. もしくは以下の内容でC:\\path\\to\\ecell4\\ecell4\\core以下にconfig.hを作成:
 
     ```cpp
