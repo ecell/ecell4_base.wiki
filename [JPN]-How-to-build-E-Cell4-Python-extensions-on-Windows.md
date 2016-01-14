@@ -30,6 +30,8 @@ http://qiita.com/kaizu/items/4f193d8be4bf3cf39f5b
 - Boost
 - HDF5
 
+See also: http://www.lfd.uci.edu/~gohlke/pythonlibs/
+
 ## building E-Cell4
 
 1. install Python and Visual C++
