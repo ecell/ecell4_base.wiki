@@ -9,7 +9,7 @@ DataSourceはデータベースなどE-Cell4外部の情報源に対する統合
 ```python
 sp = Species('X')
 sp.set_attribute('some_database_id', 'id_of_X')
-ds = SomeDatabaseDataSource(URL)
+ds = SomeDatabaseDataSource()
 print(ds.find({'id': sp.get_attribute('some_database_id')}))
 ```
 
@@ -24,7 +24,7 @@ DataSourceはジェネレータとして機能する.
 例1:
 
 ```python
-ds = SomeDatabaseDataSource(URL)
+ds = SomeDatabaseDataSource()
 for mrna in ds.find({'type': 'operon'}):
     ~mrna > mrna | k1
     for protein in ds.find({'type': 'cds', 'operon': operon}):
