@@ -25,10 +25,11 @@ DataSourceはジェネレータとして機能する.
 
 ```python
 ds = SomeDatabaseDataSource()
-for mrna in ds.find({'type': 'operon'}):
-    ~mrna > mrna | k1
-    for protein in ds.find({'type': 'cds', 'operon': operon}):
-        mrna > mrna + protein | k2
+with reaction_rules():
+    for mrna in ds.find({'type': 'operon'}):
+        ~mrna > mrna | k1
+        for protein in ds.find({'type': 'cds', 'operon': operon}):
+            mrna > mrna + protein | k2
 ```
 
 ## 目標
