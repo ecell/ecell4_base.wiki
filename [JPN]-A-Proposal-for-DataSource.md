@@ -45,7 +45,7 @@ with reaction_rules():
 ## 問題点, 課題
 
 * RDFをどう取り入れるか?
-* Simulation pipelineに実験データを組み込んで **検証** まで行うか?
+* Simulation pipelineに実験データを組み込んで **datasourceからgenerateしたmodelの妥当性の検証** まで行うか?
 
 ## 参考文献
 
