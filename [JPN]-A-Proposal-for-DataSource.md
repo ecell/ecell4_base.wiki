@@ -45,3 +45,7 @@ with reaction_rules():
 ## 問題点
 
 * RDFをどう取り入れるか?
+
+## 参考文献
+
+* Annotation of rule-based models with formal semantics to enable creation, analysis, reuse and visualization. [PMID 26559508](http://www.ncbi.nlm.nih.gov/pubmed/26559508)
