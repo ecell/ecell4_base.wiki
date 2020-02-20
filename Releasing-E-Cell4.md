@@ -1,1 +1,7 @@
-PLACE HOLDER
+# github repo
+
+
+# conda-forge
+
+
+# PyPI
