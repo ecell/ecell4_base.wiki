@@ -6,7 +6,7 @@
 # PyPI
 1. Update cmake and gsl versions in https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile with the latest conda-forge
 1. Update boost version in https://github.com/ecell/ecell4_base/blob/master/.circleci/config.yml with the latest conda-forge
-1. Check the manylinux wheel in circleci artifact
+1. Check `pip install THE_CIRCLECI_ARTIFACT_PYTHONWHEEL` in Google Colab
 1. twine upload the manylinux wheel
 
 # conda-forge
