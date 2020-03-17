@@ -1,10 +1,10 @@
 # GitHub
-1. Update version in https://github.com/ecell/ecell4_base/blob/master/setup.py
+1. Update ecell4_base version in https://github.com/ecell/ecell4_base/blob/master/setup.py
 1. New release https://github.com/ecell/ecell4_base/releases
 1. Write release note
 
 # PyPI
-1. Update https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile versions with the latest conda-forge cmake and gsl
+1. Update cmake and gsl versions in https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile versions with the latest conda-forge
 1. Update https://github.com/ecell/ecell4_base/blob/master/.circleci/config.yml with the latest conda-forge boost
 1. Check the manylinux wheel in circleci artifact
 1. twine upload the manylinux wheel
