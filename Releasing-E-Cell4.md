@@ -1,7 +1,7 @@
 # GitHub
 1. Update ecell4_base version in https://github.com/ecell/ecell4_base/blob/master/setup.py
 1. New release https://github.com/ecell/ecell4_base/releases
-1. Write release note
+1. Write release note based on pull request
 
 # PyPI
 1. Update cmake and gsl versions in https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile with the latest conda-forge
@@ -10,6 +10,7 @@
 1. twine upload the manylinux wheel
 
 # conda-forge
+1. Update https://github.com/ecell/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 1. Send pull request to https://github.com/conda-forge/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 
 
