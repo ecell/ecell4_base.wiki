@@ -12,7 +12,10 @@
 # conda-forge
 1. Sync https://github.com/ecell/ecell4_base-feedstock with upstream.
 1. Create new branch to https://github.com/ecell/ecell4_base-feedstock and checkout it.
-1. Update meta.yaml and set version to new one and build:number: to 0.
+1. Update meta.yaml
+  - version
+  - build:number: to 0.
+  - sha256 checksum
 1. [Rerender feedstocks](https://conda-forge.org/docs/maintainer/updating_pkgs.html#rerendering-feedstocks)
 1. Send pull request to https://github.com/conda-forge/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 
