@@ -10,7 +10,7 @@
 1. twine upload the manylinux wheel
 
 # conda-forge
-1. Update https://github.com/ecell/ecell4_base-feedstock/blob/master/recipe/meta.yaml
+1. Update build: number: in https://github.com/ecell/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 1. Send pull request to https://github.com/conda-forge/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 
 
