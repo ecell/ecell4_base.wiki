@@ -11,6 +11,7 @@
 
 # conda-forge
 1. Update version and set build:number: to 0 in https://github.com/ecell/ecell4_base-feedstock/blob/master/recipe/meta.yaml
+1. [Rerender feedstocks](https://conda-forge.org/docs/maintainer/updating_pkgs.html#rerendering-feedstocks)
 1. Send pull request to https://github.com/conda-forge/ecell4_base-feedstock/blob/master/recipe/meta.yaml
 
 
