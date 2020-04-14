@@ -1,6 +1,6 @@
 # GitHub
 1. Update ecell4_base version in https://github.com/ecell/ecell4_base/blob/master/setup.py
-1. Git tag push v*.*.* to ecell4_base. GitHub Actions automatically create the new release. You do NOT need to create the release by yourself.
+1. Git tag push v\*.\*.\* to ecell4_base. GitHub Actions automatically create the new release. You do NOT need to create the release by yourself.
 1. Write release note based on pull request
 
 # PyPI
