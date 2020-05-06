@@ -4,8 +4,8 @@
 1. Write release note based on the **pull requests**. Write the dependent software (cmake, gsl, hdf5 and boost) versions used in the following PyPI section.
 
 # PyPI
-1. Update cmake and gsl versions in https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile with the latest conda-forge
-1. Update ecell4_base and boost versions in https://github.com/ecell/ecell4_base/blob/master/.circleci/config.yml with the latest conda-forge
+1. Update cmake and gsl versions in https://github.com/ecell/manylinux-dockerimage/blob/master/Dockerfile based on the latest conda-forge version.
+1. Update ecell4_base and boost versions in https://github.com/ecell/ecell4_base/blob/master/.circleci/config.yml based on the latest conda-forge version.
 1. Check `pip install THE_CIRCLECI_ARTIFACT_PYTHONWHEEL` in Google Colab
 1. twine upload the manylinux wheel
 
